@@ -1,6 +1,6 @@
 <h1 align="center">Renan Couto</h1>
 
-<p align="center"><b>Consultor de TI Pleno</b><br>Cloud Azure · Suporte e infraestrutura · Desenvolvimento back-end</p>
+<p align="center"><b>Desenvolvedor Backend</b><br>Cloud Azure · Suporte e infraestrutura · Desenvolvimento back-end<br>Gama/DF</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/oliveiracouto/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
@@ -23,17 +23,21 @@ Sou formado em Análise e Desenvolvimento de Sistemas e certificado em Microsoft
 
 ### BBChain Blockchain & Digital Assets
 
-**Consultor de TI Pleno** · mar/2026 – atual
+**Desenvolvedor Backend** · dez/2026 – atual
 
-- Particionamento de tabelas PostgreSQL com centenas de milhões de registros.
-- Migração da autenticação de APIs para OAuth 2.0 (JWT) no Azure API Management, sem interrupção para os clientes.
+- Desenvolvimento e manutenção de microsserviços e integrações em Kotlin e Spring Boot.
+- Gestão de APIs no Azure API Management.
+
+**Consultor de TI Pleno** · mar/2026 – dez/2026
+
+- Otimização de bancos de dados PostgreSQL e autenticação de APIs com OAuth 2.0 (JWT).
 - Testes de carga com k6 e Taurus, e observabilidade com Grafana e KQL.
 
 **Consultor de TI Jr.** · mar/2025 – mar/2026
 
 - Desenvolvimento de APIs em Kotlin e Spring Boot.
 - Implantação com Docker e Kubernetes no Azure, e automação de CI/CD no Azure DevOps.
-- Práticas de FinOps que reduziram em 40% os custos de infraestrutura em nuvem.
+- Práticas de FinOps para reduzir custos de infraestrutura em nuvem.
 
 **Trainee de TI** · jul/2024 – mar/2025
 
